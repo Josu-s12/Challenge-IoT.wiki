@@ -14,7 +14,7 @@
 
 ## **📑 Índice**
 
-1. [Introducción](1.Introducción)  
+1. [Introducción](1.-Introducción)  
 2. [Solución Propuesta](solucion-propuesta)  
 3. [Desarrollo e Implementación](desarrollo-e-implementacion)  
 4. [Pruebas](pruebas)  
