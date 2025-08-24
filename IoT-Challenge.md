@@ -79,3 +79,111 @@ IF (inclinación > umbral_crítico) AND
 (vibración detectada OR humedad > saturación)
 THEN alerta_roja = TRUE
 ```
+
+---
+
+### **4.4 Diagramas UML**
+*(Agregar diagramas para el flujo principal y módulos de software, usando draw.io o Lucidchart)*
+
+---
+
+## **5. Configuración Experimental**
+- **Simulador:** [Wokwi](https://wokwi.com) para pruebas iniciales.  
+- **Entorno físico:** pruebas controladas en laboratorio.  
+- **Variables probadas:** inclinación, vibración, humedad y lluvia.  
+- **Procedimiento:** medición continua con intervalos de actualización de **100 ms**.  
+- **Calibración:** ajuste de umbrales mediante pruebas repetidas y registro de datos en el monitor serial.
+
+---
+
+## **6. Resultados y Análisis**
+- **Pruebas de funcionamiento exitosas** en simulación y hardware real.  
+- **Alertas precisas** cuando se superan umbrales críticos.  
+- Visualización en tiempo real de variables en el LCD.  
+*(Agregar capturas de pantalla o gráficas de validación)*
+
+---
+
+## **7. Autoevaluación**
+- **Fortalezas:**  
+  - Sistema modular y escalable.  
+  - Alertas inmediatas y confiables.  
+  - Código bien documentado.  
+- **Debilidades:**  
+  - Sensores analógicos sensibles a ruido.  
+  - Dependencia de calibración manual inicial.  
+
+---
+
+## **8. Conclusiones y Trabajo Futuro**
+- **Conclusiones:**  
+  - Se logró un sistema funcional de detección temprana con lógica de fusión confiable.  
+  - La implementación cumple los requerimientos de alerta local sin dependencia de redes.  
+
+- **Trabajo Futuro:**  
+  - Incorporar comunicación LoRa o NB-IoT para alertas remotas.  
+  - Integrar panel solar más robusto para autonomía extendida.  
+  - Implementar almacenamiento de datos y analítica en la nube.
+
+---
+
+## **9. Referencias**
+- [1] El Tiempo. (2025). *Lluvias en Cundinamarca provocan graves deslizamientos en vía Tabio-Cajicá*.  
+- [2] El Espectador. (2025). *Más de 50 familias afectadas por deslizamientos y lluvias torrenciales en Cajicá*.  
+- [3] Gobernación de Cundinamarca. (2025). *Cundinamarca declara calamidad pública por intensas lluvias*.  
+- [4] Sisgeo. (s.f.). *Deslizamientos y riesgos naturales*.  
+- [5] Vestalia. (2022). *Qué es un talud y para qué sirve*.
+
+---
+
+## **10. Anexos**
+
+### **10.1 Código Fuente**
+**Versión para Wokwi:**  
+`/code/simulacion_wokwi.ino`
+
+**Versión ESP-IDF (producción):**  
+`/code/main.c`
+
+---
+
+### **10.2 Esquemáticos**
+*(Agregar aquí diagramas de conexión generados en Fritzing o KiCad)*
+
+---
+
+### **10.3 Presupuesto Detallado**
+| Categoría               | Costo (COP) |
+|-------------------------|-------------|
+| Sensores principales    | $41,000     |
+| Sistema de alertas      | $35,000     |
+| Alimentación            | $70,000     |
+| Componentes electrónicos| $25,000     |
+| **Total**               | **$171,000** |
+
+---
+
+### **10.4 Video**
+[![Video de validación](link_del_video)](link_del_video)
+
+*(Duración máxima: 5 minutos. Incluir demostración del prototipo en acción.)*
+
+---
+
+## **11. Estructura de Repositorio**
+
+📂 Proyecto-IoT-Deslizamientos
+┣ 📂 code
+┃ ┣ simulacion_wokwi.ino
+┃ ┣ main.c
+┣ 📂 docs
+┃ ┣ diagramas/
+┃ ┣ fotos/
+┃ ┗ pruebas/
+┣ 📂 extras
+┃ ┗ datasheets/
+┣ README.md
+┗ LICENSE
+
+---
+
