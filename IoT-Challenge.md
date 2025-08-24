@@ -73,3 +73,9 @@ Diseñar e implementar un sistema IoT de **detección de inestabilidad de talude
 | 4      | Crítico     | Riesgo inminente |
 
 **Condición de alerta roja:**
+```
+IF (inclinación > umbral_crítico) AND
+(lluvia > umbral_intenso) AND
+(vibración detectada OR humedad > saturación)
+THEN alerta_roja = TRUE
+```
