@@ -166,8 +166,6 @@ THEN alerta_roja = TRUE
 ### **10.4 Video**
 [![Video de validación](link_del_video)](link_del_video)
 
-*(Duración máxima: 5 minutos. Incluir demostración del prototipo en acción.)*
-
 ---
 
 ## **11. Estructura de Repositorio**
