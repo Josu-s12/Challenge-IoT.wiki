@@ -168,20 +168,4 @@ THEN alerta_roja = TRUE
 
 ---
 
-## **11. Estructura de Repositorio**
-
-📂 Proyecto-IoT-Deslizamientos
-┣ 📂 code
-┃ ┣ simulacion_wokwi.ino
-┃ ┣ main.c
-┣ 📂 docs
-┃ ┣ diagramas/
-┃ ┣ fotos/
-┃ ┗ pruebas/
-┣ 📂 extras
-┃ ┗ datasheets/
-┣ README.md
-┗ LICENSE
-
----
 
