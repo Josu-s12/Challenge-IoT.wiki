@@ -14,7 +14,7 @@
 
 ## **📑 Índice**
 
-1. [Introducción](1-introduccion.md)  
+1. [Introducción](1-Introduccion.md)  
 2. [Solución Propuesta](2-solucion-propuesta.md)  
 3. [Desarrollo e Implementación](3-desarrollo-e-implementacion.md)  
 4. [Pruebas](4-pruebas.md)  
